@@ -48,3 +48,21 @@ Cuando este la reciba, se creará una notificación. Si pulsa en ella, se abrir�
 <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/notif_add_team.jpeg?raw=true" alt="Notificación" height="300">
 <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/addToTeamDialog.jpeg?raw=true" alt="Confirmación" height="300">
 
+## Gestión horario
+Para ver el horario que tienes cada día selecciona en el calendario un día en la parte inferior se
+mostraran la asignaturas que tienes para ese día, con su horario y aula.
+<img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/Horario.png?raw=true" alt="Pantalla principal" height="300"> 
+ 
+Para añadir una asignatura al horario hay que pulsa el '+' de la parte superior derecha, una vez pulsado tendrás que introducir el nombre de la asignatura, la clase en la que se imparte, la hora de inicio, la hora de fin y el día de la semana. Una vez completado pulsa guardar. Si no aparece la asignatura en ese momento desliza la pantalla hacia abajo para realizar un "refresh". 
+
+<center>
+  <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/Add.png?raw=true" alt="Añadir asignatura" height="300"> 
+  <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/swipe.png?raw=true" alt="Swipe" height="300">
+</center>
+
+Para borrar la asignatura pulsa el icono del cubo de basura, introduce el nombre de las asignatura y pulsa borrar. Saltará un aviso y si estás seguro de borrarla pulsa Si la asignatura sigue apareciendo haz un refresh como arriba.
+<center>
+  <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/borrar.png?raw=true" alt="Añadir asignatura" height="300"> 
+  <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/avisoBorr.png?raw=true" alt="Aviso borrar" height="300">
+</center>
+
