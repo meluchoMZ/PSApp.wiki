@@ -49,20 +49,32 @@ Cuando este la reciba, se creará una notificación. Si pulsa en ella, se abrir�
 <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/addToTeamDialog.jpeg?raw=true" alt="Confirmación" height="300">
 
 ## Gestión horario
-Para ver el horario que tienes cada día selecciona en el calendario un día en la parte inferior se
-mostraran la asignaturas que tienes para ese día, con su horario y aula.
+
+Para ver el horario que tienes cada día selecciona en el calendario un día en la parte inferior se mostraran la asignaturas que tienes para ese día, con su horario y aula.
+
 <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/Horario.png?raw=true" alt="Pantalla principal" height="300"> 
  
 Para añadir una asignatura al horario hay que pulsa el '+' de la parte superior derecha, una vez pulsado tendrás que introducir el nombre de la asignatura, la clase en la que se imparte, la hora de inicio, la hora de fin y el día de la semana. Una vez completado pulsa guardar. Si no aparece la asignatura en ese momento desliza la pantalla hacia abajo para realizar un "refresh". 
 
-<center>
+
   <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/Add.png?raw=true" alt="Añadir asignatura" height="300"> 
   <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/swipe.png?raw=true" alt="Swipe" height="300">
-</center>
+
 
 Para borrar la asignatura pulsa el icono del cubo de basura, introduce el nombre de las asignatura y pulsa borrar. Saltará un aviso y si estás seguro de borrarla pulsa Si la asignatura sigue apareciendo haz un refresh como arriba.
-<center>
+
   <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/borrar.png?raw=true" alt="Añadir asignatura" height="300"> 
   <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/avisoBorr.png?raw=true" alt="Aviso borrar" height="300">
-</center>
 
+
+## Gestión notificaciones de horario
+
+Para configurar las notificaciones primero tienes que activarlas pulsando el icono de la campana el cual se modificara indicando que están las notificaciones activadas (icono campana sonando), una vez activas puedes configurar la hora de notificación diaria pulsando en el icono del reloj. 
+
+  <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/notificacion1.png?raw=true" alt="Activar notificación" height="300"> 
+  <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/notificacion3.png?raw=true" alt="Establecer hora" height="300">
+  <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/notificacion2.png?raw=true" alt="Notificación activada" height="300">
+
+Si quieres desactivarlas vuelve a pulsar el icono de la campana y este cambiara a la campana del principio. Ten en cuenta que para poder establecer un horario de notificación debes tener las notificaciones activadas.
+
+<img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/notificacion6.png?raw=true" alt="Activar notificación" height="300" align="center">   
