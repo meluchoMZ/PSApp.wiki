@@ -43,7 +43,7 @@ Para añadir un equipo, pulsa el icono del equipo (grupo de contactos) de la pan
 También se pueden añadir contactos a equipos. Para esto, ve a la pantalla de contactos y mantén pulsado un contacto. Se abrirá un menú contextual. Pulsa el botón _Añadir a equipo..._.  
  Una vez hecho esto, se abrirá una ventana con los equipos disponibles. Solo puedes contactos a equipos de tu propia creación.  
  Selecciona el equipo al que quieras añadir tu contacto pulsando en él. En ese momento se enviará una invitación al contacto.  
-Cuando este la reciba, se creará una notificación. Si pulsa en ella, se abrirá un diálogo y si pulsa en _Aceptar_ se añadirá al equipo. Este mecanismo también funciona si la aplicación está cerrada o en segundo plano.
+Cuando este la reciba, se creará una notificación. Si pulsa en ella, se abrirá un diálogo y si pulsa en _Aceptar_ se añadirá al equipo. Este mecanismo también funciona si la aplicación está cerrada o en segundo plano.  
 <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/add_to_Team.jpeg?raw=true" alt="Añadir a equipo" height="300">
 <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/notif_add_team.jpeg?raw=true" alt="Notificación" height="300">
 <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/addToTeamDialog.jpeg?raw=true" alt="Confirmación" height="300">
