@@ -31,9 +31,14 @@ Si en la página principal pulsas en _Cuenta_ (barra inferior, botón más hacia
 <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/account_view.jpeg?raw=true" alt="Pantalla de cuenta" height="300">  
 ## Añadir contactos y equipos
 Para añadir un contacto, pulsa el icono del contacto en la pantalla principal (barra inferior, botón más hacia la izquierda). Una vez ahí, pulsa el botón '+' de la parte superior de la pantalla.  
+<img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/contacts_view.jpeg?raw=true" alt="Pantalla de contactos" height="300">  
+
 Introduce el email del contacto que quieras añadir y pulsa en añadir. Solo puedes añadir usuarios de Agendaly.  
+<img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/add_contact.jpeg?raw=true" alt="Añadir contacto" height="300">  
 
 Para añadir un equipo, pulsa el icono del equipo (grupo de contactos) de la pantalla principal (barra inferior, botón a la derecha del botón de contactos). El procedimiento es similar al de añadir un contacto.  
+<img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/teams_view.jpeg?raw=true" alt="Pantalla equipos" height="300">
+<img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/add_team.jpeg?raw=true" alt="Añadir equipo" height="300">
 
 También se pueden añadir contactos a equipos. Para esto, ve a la pantalla de contactos y mantén pulsado un contacto. Se abrirá un menú contextual. Pulsa el botón _Añadir a equipo..._.  
  Una vez hecho esto, se abrirá una ventana con los equipos disponibles. Solo puedes contactos a equipos de tu propia creación.  
