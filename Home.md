@@ -9,3 +9,16 @@ Con Agendaly
 - Acceso sin conexión gracias al almacenamiento local.
 - Tener contactos de estudio, crear equipos de estudio para las tareas y añadirlos.
 - Backup de contactos y equipos asociado a la cuenta.
+
+# Manual de usuario
+## Inicio de sesión
+Para usar la aplicación con todas sus funcionalidades debes estar conectado a internet.
+Al inicial la app te pedirá que inicies sesión. Tienes dos opciones: 
+- Iniciar sesión con una cuenta de Agendaly (si no tienes puedes registrarte).
+- Iniciar sesión con una cuenta de Google
+Para registrarte en Agendaly, simplemente escribe tu dirección de correo electrónico y una contraseña y pulsa en _Registrarse_.
+Si ya dispones de una cuenta en Agendaly, simplemente pulsa en _Iniciar sesión_ despues de haber introducido tu dirección de correo y contraseña.
+Si no quieres registrarte en Agendaly, siempre puedes iniciar sesión con Google pulsando el botón homónimo.
+![Pantalla de inicio de sesión](https://github.com/meluchoMZ/PSApp/blob/develop/doc/view.jpeg?raw=true)
+Una vez hecho este paso, se te llevará a la página de inicio
+![Página de inicio](https://github.com/meluchoMZ/PSApp/blob/develop/doc/Horario.png?raw=true)
