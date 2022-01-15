@@ -19,6 +19,6 @@ Al inicial la app te pedirá que inicies sesión. Tienes dos opciones:
 Para registrarte en Agendaly, simplemente escribe tu dirección de correo electrónico y una contraseña y pulsa en _Registrarse_.
 Si ya dispones de una cuenta en Agendaly, simplemente pulsa en _Iniciar sesión_ despues de haber introducido tu dirección de correo y contraseña.
 Si no quieres registrarte en Agendaly, siempre puedes iniciar sesión con Google pulsando el botón homónimo.
-![Pantalla de inicio de sesión](https://github.com/meluchoMZ/PSApp/blob/develop/doc/view.jpeg?raw=true =x250)
+![Pantalla de inicio de sesión](https://github.com/meluchoMZ/PSApp/blob/develop/doc/view.jpeg?raw=true | width=100)
 Una vez hecho este paso, se te llevará a la página de inicio
-![Página de inicio](https://github.com/meluchoMZ/PSApp/blob/develop/doc/Horario.png?raw=true)
+![Página de inicio](https://github.com/meluchoMZ/PSApp/blob/develop/doc/Horario.png?raw=true | width=100)
