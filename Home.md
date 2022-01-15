@@ -18,7 +18,23 @@ Al inicial la app te pedirá que inicies sesión. Tienes dos opciones:
 - Iniciar sesión con una cuenta de Google
 Para registrarte en Agendaly, simplemente escribe tu dirección de correo electrónico y una contraseña y pulsa en _Registrarse_.
 Si ya dispones de una cuenta en Agendaly, simplemente pulsa en _Iniciar sesión_ despues de haber introducido tu dirección de correo y contraseña.
-Si no quieres registrarte en Agendaly, siempre puedes iniciar sesión con Google pulsando el botón homónimo.
-<img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/view.jpeg?raw=true" alt="Pantalla de inicio de sesión" height="300">
-Una vez hecho este paso, se te llevará a la página de inicio
-<img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/view.jpeg?raw=true" alt="Pantalla de inicio" height="300">
+Si no quieres registrarte en Agendaly, siempre puedes iniciar sesión con Google pulsando el botón homónimo.  
+
+<img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/view.jpeg?raw=true" alt="Pantalla de inicio de sesión" height="300">  
+
+Una vez hecho este paso, se te llevará a la página de inicio  
+
+<img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/Horario.png?raw=true" alt="Pantalla de inicio" height="300">  
+## Cerrar sesión
+Si en la página principal pulsas en _Cuenta_ (barra inferior, botón más hacia la derecha) podrás ver los detalles de la cuenta. Cierra sesión en el botón homónimo.  
+<img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/account_view.jpeg?raw=true" alt="Pantalla de cuenta" height="300">  
+## Añadir contactos y equipos
+Para añadir un contacto, pulsa el icono del contacto en la pantalla principal (barra inferior, botón más hacia la izquierda). Una vez ahí, pulsa el botón '+' de la parte superior de la pantalla.  
+Introduce el email del contacto que quieras añadir y pulsa en añadir. Solo puedes añadir usuarios de Agendaly.  
+
+Para añadir un equipo, pulsa el icono del equipo (grupo de contactos) de la pantalla principal (barra inferior, botón a la derecha del botón de contactos). El procedimiento es similar al de añadir un contacto.  
+
+También se pueden añadir contactos a equipos. Para esto, ve a la pantalla de contactos y mantén pulsado un contacto. Se abrirá un menú contextual. Pulsa el botón _Añadir a equipo..._.  
+ Una vez hecho esto, se abrirá una ventana con los equipos disponibles. Solo puedes contactos a equipos de tu propia creación.  
+ Selecciona el equipo al que quieras añadir tu contacto pulsando en él. En ese momento se enviará una invitación al contacto.  
+Cuando este la reciba, se creará una notificación. Si pulsa en ella, se abrirá un diálogo y si pulsa en _Aceptar_ se añadirá al equipo. Este mecanismo también funciona si la aplicación está cerrada o en segundo plano.
