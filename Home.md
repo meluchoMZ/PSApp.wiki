@@ -25,6 +25,7 @@ Si no quieres registrarte en Agendaly, siempre puedes iniciar sesión con Google
 Una vez hecho este paso, se te llevará a la página de inicio  
 
 <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/Horario.png?raw=true" alt="Pantalla de inicio" height="300">  
+ 
 ## Cerrar sesión
 Si en la página principal pulsas en _Cuenta_ (barra inferior, botón más hacia la derecha) podrás ver los detalles de la cuenta. Cierra sesión en el botón homónimo.  
 <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/account_view.jpeg?raw=true" alt="Pantalla de cuenta" height="300">  
