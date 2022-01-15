@@ -67,7 +67,7 @@ Para borrar la asignatura pulsa el icono del cubo de basura, introduce el nombre
   <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/avisoBorr.png?raw=true" alt="Aviso borrar" height="300">
 
 
-## Gestión notificaciones de horario
+### Gestión notificaciones de horario
 
 Para configurar las notificaciones primero tienes que activarlas pulsando el icono de la campana el cual se modificara indicando que están las notificaciones activadas (icono campana sonando), una vez activas puedes configurar la hora de notificación diaria pulsando en el icono del reloj. 
 
@@ -75,6 +75,33 @@ Para configurar las notificaciones primero tienes que activarlas pulsando el ico
   <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/notificacion3.png?raw=true" alt="Establecer hora" height="300">
   <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/notificacion2.png?raw=true" alt="Notificación activada" height="300">
 
-Si quieres desactivarlas vuelve a pulsar el icono de la campana y este cambiara a la campana del principio. Ten en cuenta que para poder establecer un horario de notificación debes tener las notificaciones activadas.
+Si quieres desactivarlas vuelve a pulsar el icono de la campana y este cambiará a la campana del principio. Ten en cuenta que para poder establecer un horario de notificación debes tener las notificaciones activadas.
 
 <img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/notificacion6.png?raw=true" alt="Activar notificación" height="300" align="center">   
+
+## Uso del calendario
+
+Para ir a esta pantalla es necesario pulsar el botón del calendario en la barra inferior. 
+
+<img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/calendar1.jpg?raw=true" alt="pantalla principal del calendario" height="300"> 
+
+Si se selecciona un día para abrir el detalle, se pueden ver los eventos que se hayan creado con anterioridad para ese día. También se muestra un menú en la parte superior de la pantalla con dos iconos para añadir y borrar un evento.
+
+<img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/calendar2.jpg?raw=true" alt="día sin eventos planeados" height="300"> 
+<img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/calendar4.jpg?raw=true" alt="día con un evento planeado" height="300"> 
+
+Si se selecciona la opción de crear un nuevo evento, se mostrará una pantalla con los datos a rellenar.
+
+<img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/calendar3.jpg?raw=true" alt="pantalla de creación de evento" height="300"> 
+
+Seleccionando la opción de borrar, se mostrará una pantalla donde se puede introducir el nombre del evento a eliminar.
+
+<img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/calendar6.jpg?raw=true" alt="pantalla de eliminación de evento" height="300"> 
+
+### Notificaciones del calendario
+
+En el momento en el que se crea un evento, es posible especificar los días de antelación con los que se desea recibir una notificación con la información del mismo. Esta opción se puede activar, desactivar y modificar en cualquier momento y para cualquier evento individualmente.
+
+<img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/calendar3.jpg?raw=true" alt="pantalla de creación de evento" height="300"> 
+<img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/calendar5.jpg?raw=true" alt="notificación de un evento" height="300"> 
+<img src="https://github.com/meluchoMZ/PSApp/blob/develop/doc/calendar4.jpg?raw=true" alt="modificación de la notificacion" height="300"> 
